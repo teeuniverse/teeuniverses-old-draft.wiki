@@ -1,1 +1,3 @@
-The documentation can be found on "www.teeworlds.com":http://www.teeworlds.com/?page=docs
+# Welcome to the ModAPI wiki
+
+This wiki contains tutorials about how to create mods for Teeworlds with ModAPI.
