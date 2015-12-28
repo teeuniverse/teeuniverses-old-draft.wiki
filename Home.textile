@@ -1,1 +1,6 @@
-This wiki contains tutorials about how to create mods for Teeworlds with ModAPI.
+This wiki contains tutorials and documentation about how to create mods for Teeworlds with ModAPI.
+
+* [[Broadcast]] : Send a message displayed in the top part of screen.
+* [[Sprite]] : Send a sprite displayed in the world.
+* [[Line]] : Send a line displayed in the world
+* [[Skin modifier]] : Change the skin of some players, to create teams or classes.
