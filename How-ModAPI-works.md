@@ -1,0 +1,4 @@
+ModAPI is based on Teeworlds, but use sometimes its own structures and design to shorten the time required to create a mod. The purpose of this page is to explain the general design of TeeWorlds and ModAPI.
+
+## Map
+A map contains three type of data: graphics, physics and entities. Graphics are used only on the client side. Physics is defined in the game layer by tiles, and tell both server and clients which part of the map a tee of an object can collide and hook. Graphics and Physics are not affected by ModAPI, and are used in the same why than in vanilla. The last part of the map, entities, tell the server where must be generated objects in the worlds. In vanilla, this information is in the game layer. In ModAPI, a new type of layer, called entities layer, contains the list of entities.
