@@ -1,6 +1,5 @@
-This wiki contains tutorials and documentation about how to create mods for Teeworlds with ModAPI.
+ModAPI Roadmap:
 
-* [[Broadcast]] : Send a message displayed in the top part of screen.
-* [[Sprite]] : Send a sprite displayed in the world.
-* [[Line]] : Send a line displayed in the world
-* [[Skin modifier]] : Change the skin of some players, to create teams or classes.
+
+ * Finish the compatibility of the client with 0.6 servers
+ * Fix the bug with latency on the ModAPI server
