@@ -1,5 +1,7 @@
 ModAPI Roadmap:
 
-
+ * Create assets for all weapons
+ * Create new asset type: Weapon (skin, animation, cursor)
+ * Display a line to at least see the missing hook
  * Finish the compatibility of the client with 0.6 servers
  * Fix the bug with latency on the ModAPI server
